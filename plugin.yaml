@@ -1,0 +1,7 @@
+id: dock
+name: 鱼塘码头
+version: 0.1.0
+description: 同机多条鱼之间显式寄送文字、链接、任务和文件的小码头：通过本机共享信箱投递，不自动同步记忆，不跨机联网。
+apiVersion: "1.0.0"
+depends: [tools, web]
+repository: https://github.com/gfdcgjiy/whalelife-plugin-dock
